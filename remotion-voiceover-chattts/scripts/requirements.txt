@@ -1,0 +1,5 @@
+ChatTTS @ git+https://github.com/2noise/ChatTTS
+torch>=2.2
+torchaudio>=2.2
+scipy
+numpy
